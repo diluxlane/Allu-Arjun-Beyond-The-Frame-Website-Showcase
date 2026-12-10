@@ -1,6 +1,6 @@
 # Allu Arjun — Beyond the Frame
 
-A cinematic tribute website built as one continuous scroll timeline, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+A cinematic tribute concept project built as one continuous scroll timeline, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://allu-arjun-beyond-the-frame-website-zyberlane.vercel.app
 
